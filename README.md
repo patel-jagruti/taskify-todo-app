@@ -1,16 +1,94 @@
-# React + Vite
+# ✅ Taskify — Premium Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beautiful, feature-rich **React + Vite** Todo App with a stunning dark glassmorphism UI.
 
-Currently, two official plugins are available:
+![Taskify](https://img.shields.io/badge/React-18-61dafb?style=flat&logo=react)
+![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat&logo=vite)
+![License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🌟 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- ➕ **Add Tasks** — via button or `Enter` key
+- 🔥 **Priority Levels** — High / Medium / Low with color-coded borders
+- 📁 **Categories** — Personal, Work, Health, Learning, Shopping
+- ✅ **Toggle Complete** — Animated custom checkboxes
+- ✏️ **Inline Edit** — Click edit, press `Enter` to save, `Escape` to cancel
+- 🗑️ **Delete Tasks** — Hover-reveal action buttons
+- 🔍 **Search** — Filter tasks by name or category
+- 🗂️ **Filter Tabs** — All / Active / Completed
+- 📊 **Stats Bar** — Total, Completed, Pending counts
+- 🎯 **Progress Bar** — Animated shimmer progress
+- 🧹 **Clear Completed** — Bulk remove done tasks
+- 💾 **LocalStorage** — Tasks persist across page reloads
+- 📱 **Fully Responsive** — Works beautifully on mobile
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/taskify-todo-app.git
+
+# Navigate to the project directory
+cd taskify-todo-app
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
+```
+
+Then open **http://localhost:5173** in your browser.
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| **React 18** | UI framework |
+| **Vite 8** | Build tool & dev server |
+| **Vanilla CSS** | Styling (glassmorphism, animations) |
+| **LocalStorage** | Data persistence |
+| **Google Fonts (Inter)** | Typography |
+
+---
+
+## 📁 Project Structure
+
+```
+taskify-todo-app/
+├── public/
+├── src/
+│   ├── App.jsx        # Main app component
+│   ├── index.css      # Global premium styles
+│   └── main.jsx       # Entry point
+├── index.html
+└── package.json
+```
+
+---
+
+## 📸 UI Highlights
+
+- 🌑 Deep dark background with animated glowing orbs
+- 🪟 Glassmorphism cards with blur & border effects
+- 🎨 Purple-to-blue gradient accents
+- ✨ Smooth micro-animations on every interaction
+- 📊 Shimmer-animated progress bar
+
+---
+
+## 📝 License
+
+MIT © 2026
